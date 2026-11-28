@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://://ko-fi.comsebee"><img src="https://img.shields.io/badge/Ko--fi-Soutenir%20VidaaCast-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi"/></a>
+  <a href="https://://ko-fi.com/sebee"><img src="https://img.shields.io/badge/Ko--fi-Soutenir%20VidaaCast-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi"/></a>
   <img src="https://img.shields.io/badge/Docker-Unraid%20Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Unraid"/>
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License"/>
 </p>
