@@ -2,24 +2,24 @@
 <Container version="2">
   <Name>VidaaCast</Name>
   <Repository>ghcr.io/sebaestabien/vidaacast:latest</Repository>
-  <Registry>https://github.com</Registry>
+  <Registry>https://github.com/sebaestabien/VidaaCast/pkgs/container/vidaacast</Registry>
   <Network>bridge</Network>
   <MyIP/>
   <MyMAC/>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
-  <Support>https://github.com</Support>
-  <Project>https://github.com</Project>
+  <Support>https://github.com/sebaestabien/VidaaCast/issues</Support>
+  <Project>https://github.com/sebaestabien/VidaaCast</Project>
   <Overview>VidaaCast (Unraid Edition by Sebee) - Local control, custom HTML5 web-app tile installer and virtual remote for Hisense / VIDAA Smart TVs (based on Sidee by Empi9245, MIT License).</Overview>
   <Category>MediaApp:Video Tools:</Category>
   <WebUI>http://[IP]:[PORT:8787]/?key=ChangeMeSecretKey123</WebUI>
-  <TemplateURL>https://githubusercontent.com</TemplateURL>
-  <Icon>https://githubusercontent.com</Icon>
+  <TemplateURL>https://raw.githubusercontent.com/sebaestabien/VidaaCast/main/unraid-template/VidaaCast.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/sebaestabien/VidaaCast/main/assets/vidaacast-logo.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
   <DonateText>Soutenir VidaaCast sur Ko-fi</DonateText>
-  <DonateLink>https://ko-fi.com</DonateLink>
+  <DonateLink>https://ko-fi.com/sebee</DonateLink>
   <Requires>Requires a compatible Hisense or VIDAA Smart TV (VIDAA U6/U7/U8/U9+) on the same local network. Change the default SIDEE_KEY before exposing the WebUI.</Requires>
   <Config Name="WebUI Port" Target="8787" Default="8787" Mode="tcp" Description="Port de l'interface WebUI VidaaCast" Type="Port" Display="always" Required="true" Mask="false">8787</Config>
   <Config Name="Access Key (SIDEE_KEY)" Target="SIDEE_KEY" Default="ChangeMeSecretKey123" Mode="{3}" Description="Clé de sécurité obligatoire pour accéder au tableau de bord (?key=...)" Type="Variable" Display="always" Required="true" Mask="true">ChangeMeSecretKey123</Config>
