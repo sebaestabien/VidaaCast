@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Maintainer>
+  <Icon>https://raw.githubusercontent.com/sebaestabien/VidaaCast/main/assets/vidaacast-logo.png</Icon>
+  <Profile>Self-hosting and Unraid enthusiast maintaining VidaaCast (Unraid Edition) for Hisense / VIDAA Smart TVs.</Profile>
+  <DonateLink>https://ko-fi.com/sebee</DonateLink>
+  <DonateText>Soutenir VidaaCast sur Ko-fi</DonateText>
+  <Forum>https://forums.unraid.net/topic/201451-support-vidaacast-local-control-custom-html5-tiles-virtual-remote-for-hisense-vidaa-smart-tvs/</Forum>
+</Maintainer>
