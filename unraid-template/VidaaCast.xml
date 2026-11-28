@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Container version="2">
+  <Name>VidaaCast</Name>
+  <Repository>ghcr.io/sebaestabien/vidaacast:latest</Repository>
+  <Registry>https://://github.comsebaestabien/VidaaCast/pkgs/container/vidaacast</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <MyMAC/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://://github.comsebaestabien/VidaaCast/issues</Support>
+  <Project>https://://github.comsebaestabien/VidaaCast</Project>
+  <Overview>VidaaCast (Unraid Edition by Sebee) - Local control, custom HTML5 web-app tile installer and virtual remote for Hisense / VIDAA Smart TVs (based on Sidee by Empi9245, MIT License).</Overview>
+  <Category>MediaApp:Video Tools:</Category>
+  <WebUI>http://[IP]:[PORT:8787]/?key=ChangeMeSecretKey123</WebUI>
+  <TemplateURL>https://://githubusercontent.comsebaestabien/VidaaCast/main/unraid-template/VidaaCast.xml</TemplateURL>
+  <Icon>https://://githubusercontent.comsebaestabien/VidaaCast/main/assets/vidaacast-logo.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DonateText>Soutenir VidaaCast sur Ko-fi</DonateText>
+  <DonateLink>https://://ko-fi.comsebee</DonateLink>
+  <Requires>Requires a compatible Hisense or VIDAA Smart TV (VIDAA U6/U7/U8/U9+) on the same local network. Change the default SIDEE_KEY before exposing the WebUI.</Requires>
+  <Config Name="WebUI Port" Target="8787" Default="8787" Mode="tcp" Description="Port de l'interface WebUI VidaaCast" Type="Port" Display="always" Required="true" Mask="false">8787</Config>
+  <Config Name="Access Key (SIDEE_KEY)" Target="SIDEE_KEY" Default="ChangeMeSecretKey123" Mode="{3}" Description="Clé de sécurité obligatoire pour accéder au tableau de bord (?key=...)" Type="Variable" Display="always" Required="true" Mask="true">ChangeMeSecretKey123</Config>
+  <Config Name="Unraid Host IP (SIDEE_HOST)" Target="SIDEE_HOST" Default="" Mode="{3}" Description="Adresse IP locale de votre serveur Unraid (pour les QR codes mobile)" Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="Appdata Directory" Target="/app/data" Default="/mnt/user/appdata/vidaacast" Mode="rw" Description="Dossier persistant de configuration et favoris" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/vidaacast</Config>
+</Container>

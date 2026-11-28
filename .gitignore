@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.runtime/
+*.tar.gz
+session.json
+favorites.json
+tv_history.json
+.env
