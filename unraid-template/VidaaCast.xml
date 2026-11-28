@@ -8,7 +8,7 @@
   <MyMAC/>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
-  <Support>https://github.com/sebaestabien/VidaaCast/issues</Support>
+  <Support>https://forums.unraid.net/topic/201451-support-vidaacast-local-control-custom-html5-tiles-virtual-remote-for-hisense-vidaa-smart-tvs/</Support>
   <Project>https://github.com/sebaestabien/VidaaCast</Project>
   <Overview>VidaaCast (Unraid Edition by Sebee) - Local control, custom HTML5 web-app tile installer and virtual remote for Hisense / VIDAA Smart TVs (based on Sidee by Empi9245, MIT License).</Overview>
   <Category>MediaApp:Video Tools:</Category>
